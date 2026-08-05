@@ -276,6 +276,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 860px) {
   .nav__toggle { display: block; }
   .nav__cta { display: none; }
+
+  .nav__inner {
+    position: relative;
+    justify-content: center;
+  }
+
+  .brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .nav__toggle {
+    position: absolute;
+    right: 0;
+  }
+
   .nav__links {
     position: fixed;
     inset: 78px 0 auto 0;
@@ -321,7 +338,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background-position: center;
   opacity: 0;
   transition: opacity 1.6s var(--ease);
-  filter: saturate(0.65) brightness(0.42);
+  filter: saturate(0.72) brightness(0.56);
 }
 .hero__bg.is-active { opacity: 1; }
 
@@ -331,7 +348,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(120% 90% at 70% 10%, rgba(10, 10, 11, 0.15), rgba(10, 10, 11, 0.94) 72%),
+    radial-gradient(120% 90% at 70% 10%, rgba(10, 10, 11, 0.1), rgba(10, 10, 11, 0.86) 72%),
     linear-gradient(to top, var(--ink) 2%, rgba(10, 10, 11, 0) 45%);
 }
 
@@ -444,6 +461,47 @@ button { font: inherit; color: inherit; cursor: pointer; }
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted);
+}
+@media (max-width: 760px) {
+  .hero {
+    justify-content: center;
+    padding-top: 118px;
+    padding-bottom: 72px;
+  }
+
+  .hero__inner {
+    text-align: center;
+  }
+
+  .hero__eyebrow {
+    justify-content: center;
+  }
+
+  .hero__title,
+  .hero__ghost {
+    font-size: clamp(3.1rem, 16vw, 7rem);
+  }
+
+  .hero__bg {
+    filter: saturate(0.82) brightness(0.74);
+  }
+
+  .hero::after {
+    background:
+      radial-gradient(120% 90% at 70% 10%, rgba(10, 10, 11, 0.06), rgba(10, 10, 11, 0.58) 72%),
+      linear-gradient(to top, rgba(10, 10, 11, 0.82) 4%, rgba(10, 10, 11, 0) 54%);
+  }
+
+  .hero__foot {
+    margin-top: 18px;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .hero__sub,
+  .hero__meta {
+    display: none;
+  }
 }
 @keyframes scrollPulse {
   0%, 100% { transform: scaleX(0.35); opacity: 0.5; }

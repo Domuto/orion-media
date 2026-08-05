@@ -1,4 +1,3 @@
-import Belt from "./Belt";
 import { clientLogos } from "@/data/site";
 
 export default function ClientStrip() {
@@ -9,7 +8,6 @@ export default function ClientStrip() {
     <section className="section section--tight strip--dark" aria-label="Clients">
       <div className="wrap">
         <p className="strip__label">
-          <Belt />
           Trusted across the Southeast
         </p>
       </div>
