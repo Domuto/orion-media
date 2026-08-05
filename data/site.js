@@ -45,7 +45,7 @@ export const site = {
     "A full-service digital agency built to help your business succeed in today's ever-evolving media climate.",
   metaDescription:
     "Orion Media is a full-service digital marketing agency in Atlanta — video production, photography, drone, web design, and social media management.",
-  url: "https://www.orionmediaco.com",
+  url: "https://orion-media-five.vercel.app",
   email: "hello@orionmediaco.com", // TODO: swap for the real inbox
   social: {
     instagram: "https://instagram.com/orionmediaco",
