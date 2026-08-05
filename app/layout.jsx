@@ -24,11 +24,13 @@ export const metadata = {
     url: site.url,
     siteName: site.name,
     type: "website",
+    images: [{ url: "/soc.png", width: 1200, height: 630, alt: `${site.name} social share image` }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} — Digital Marketing Agency in Atlanta`,
     description: site.metaDescription,
+    images: ["/soc.png"],
   },
 };
 
